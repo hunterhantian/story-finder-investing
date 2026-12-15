@@ -1,0 +1,186 @@
+narrative_id,narrative,company,ticker,inclusion_basis,scope
+01,PC / Wintel,Microsoft,MSFT,清单与叙事文件点名为操作系统平台载体,纳入
+01,PC / Wintel,Intel,INTC,清单与叙事文件点名为处理器平台载体,纳入
+01,PC / Wintel,Compaq,CPQ,叙事文件点名为整机厂；后来退市,纳入
+01,PC / Wintel,Dell,DELL1,叙事文件点名为整机厂；Dell Inc 后来退市，与后来的 DELL 不是同一证券,纳入
+01,PC / Wintel,Gateway,GTW,叙事文件点名为整机厂；后来退市,纳入
+01,PC / Wintel,IBM,IBM,叙事文件点名为整机厂与 OS/2 挑战者,纳入
+01,PC / Wintel,HP,HPQ,叙事文件点名为整机厂；现证券为后来拆分后的 HP Inc,纳入
+01,PC / Wintel,AMD,AMD,叙事文件点名为兼容处理器挑战者,纳入
+01,PC / Wintel,Apple,AAPL,叙事文件点名为 Macintosh / Mac OS 挑战者,纳入
+01,PC / Wintel,Cyrix,,叙事文件点名，但本步未在 Sharadar 代码表核到独立美国上市证券,范围外
+02,互联网 / Dot-com,Netscape,NSCP,叙事文件点名为浏览器入口；后来被收购退市,纳入
+02,互联网 / Dot-com,Yahoo,YHOO,清单与叙事文件点名为门户；后来退市,纳入
+02,互联网 / Dot-com,Amazon,AMZN,清单与叙事文件点名为互联网零售载体,纳入
+02,互联网 / Dot-com,eBay,EBAY,清单与叙事文件点名为网上交易平台,纳入
+02,互联网 / Dot-com,America Online / Time Warner,TWX,叙事文件点名 AOL 与时代华纳合并；当时可交易主体用时代华纳价格序列,纳入
+02,互联网 / Dot-com,Pets.com,IPET,叙事文件点名为负毛利仍上市的电商；后来清算退市,纳入
+02,互联网 / Dot-com,Priceline / Booking,BKNG,叙事窗口内上市的互联网旅行平台；1999 年上市,纳入
+03,电信与光纤,Cisco,CSCO,清单与叙事文件点名为设备商；2000 年市值报道,纳入
+03,电信与光纤,Lucent,LU1,清单与叙事文件点名；后来与阿尔卡特合并退市。LU 现为另一家公司，不用,纳入
+03,电信与光纤,Nortel,NRTLQ,清单与叙事文件点名；后来退市,纳入
+03,电信与光纤,JDS Uniphase,VIAV,清单点名 JDS Uniphase；Sharadar 现用代码 VIAV，相关代码含 JDSU,纳入
+03,电信与光纤,Corning,GLW,清单与叙事文件点名为光纤供给,纳入
+03,电信与光纤,WorldCom,WCOEQ,清单与叙事文件点名；2002 年破产退市,纳入
+03,电信与光纤,Qwest,Q1,清单点名；后来并入退市。现代码 Q 不是这家公司,纳入
+03,电信与光纤,Level 3,LVLT,清单与叙事文件点名；后来退市,纳入
+03,电信与光纤,Global Crossing,GX,叙事文件写 2002 年破产；上市主体按 Global Crossing Cayman 1998–2002 价格序列,纳入
+03,电信与光纤,Vodafone,VOD,叙事文件英国 3G 牌照中标者，美国存托股,纳入
+03,电信与光纤,BT Group,BTTGY,叙事文件英国牌照安排涉及 BT；美国存托股后来退市,纳入
+03,电信与光纤,Orange,ORANY,叙事文件英国牌照中标者 Orange；美国存托股后来退市,纳入
+03,电信与光纤,Deutsche Telekom,DTEGY,叙事写德国 UMTS 拍卖；美国存托股后来退市。未逐家核完全部德国中标人,纳入
+03,电信与光纤,Telefonica,TELFY,欧洲运营商美国存托股；叙事写欧洲牌照负担。是否当时被点名为牌照买家，本名单按欧洲 3G 运营商纳入,纳入
+04,搜索与效果广告,Google / Alphabet,GOOGL,清单与叙事文件点名；2004 年上市,纳入
+04,搜索与效果广告,Yahoo,YHOO,叙事文件写收购 Overture，是当时门户对照,纳入
+04,搜索与效果广告,Overture / GoTo,OVER,叙事文件写 GoTo 1999 年上市，后为 Overture；被 Yahoo 收购后退市,纳入
+04,搜索与效果广告,Ask Jeeves,ASKJ,叙事文件点名为 Google 流量合作网站；后来退市,纳入
+04,搜索与效果广告,AOL,TWX,叙事文件点名 AOL 为流量合作方；2000 年代可交易主体沿用时代华纳序列至 AOL 分拆前,纳入
+05,Web 2.0 / 社交,Google,GOOGL,用户提纲与叙事文件点名,纳入
+05,Web 2.0 / 社交,Facebook / Meta,META,用户提纲与叙事文件点名；2012 年上市,纳入
+05,Web 2.0 / 社交,Twitter,TWTR,用户提纲点名；2013 年上市，属于窗口后余波，文件写明不能证明 2012 年结束；后来退市,纳入
+05,Web 2.0 / 社交,YouTube,,2006 年被 Google 收购，当时不是独立美国上市公司,范围外
+05,Web 2.0 / 社交,MySpace,,叙事文件写收购与出售，当时不是独立美国上市公司,范围外
+05,Web 2.0 / 社交,Friendster,,叙事文件点名，未找到美国上市,范围外
+06,电子商务,Amazon,AMZN,叙事文件点名,纳入
+06,电子商务,eBay,EBAY,叙事文件点名为交易平台,纳入
+06,电子商务,Pets.com,IPET,叙事文件点名；后来退市,纳入
+06,电子商务,Alibaba,BABA,叙事文件点名；2014 年美国上市,纳入
+06,电子商务,JD.com,JD,叙事文件点名；2014 年美国上市,纳入
+06,电子商务,PDD,PDD,叙事文件点名；2018 年上市，作为 2014 年高峰之后的对照,纳入
+07,云计算 / SaaS,Salesforce,CRM,叙事文件点名；2004 年上市,纳入
+07,云计算 / SaaS,Amazon,AMZN,叙事文件点名 AWS 分部,纳入
+07,云计算 / SaaS,Microsoft,MSFT,叙事文件点名 Azure,纳入
+07,云计算 / SaaS,Google / Alphabet,GOOGL,叙事文件点名云业务,纳入
+07,云计算 / SaaS,Workday,WDAY,叙事文件点名为后来的 SaaS 载体,纳入
+07,云计算 / SaaS,ServiceNow,NOW,叙事文件点名为后来的 SaaS 载体,纳入
+07,云计算 / SaaS,Snowflake,SNOW,叙事文件点名 2020 年上市,纳入
+07,云计算 / SaaS,Oracle,ORCL,叙事文件点名为转向云的传统软件公司,纳入
+07,云计算 / SaaS,IBM,IBM,叙事文件点名为转向云的传统软件公司,纳入
+07,云计算 / SaaS,SAP,SAP,叙事文件点名；美国存托股,纳入
+08,移动互联网 / 智能手机,Apple,AAPL,清单与叙事文件点名,纳入
+08,移动互联网 / 智能手机,Google / Alphabet,GOOGL,清单与叙事文件点名 Android,纳入
+08,移动互联网 / 智能手机,Nokia,NOK,叙事文件点名份额下降；美国存托股,纳入
+08,移动互联网 / 智能手机,BlackBerry,BB,叙事文件点名份额下降；加拿大发行人，美国上市,纳入
+08,移动互联网 / 智能手机,Microsoft,MSFT,叙事文件写收购 Nokia 手机业务与 Windows Phone 挑战,纳入
+08,移动互联网 / 智能手机,Samsung,,叙事文件点名 Android 硬件供给，本步未在 Sharadar 代码表找到美国普通股或存托股,范围外
+09,共享经济,Uber,UBER,清单与叙事文件点名；2019 年上市。此前多年为未上市,纳入
+09,共享经济,Lyft,LYFT,叙事文件点名；2019 年上市,纳入
+09,共享经济,Airbnb,ABNB,清单与叙事文件点名；2020 年上市,纳入
+09,共享经济,Didi,DIDIY,叙事文件点名；2021 年美国上市，后来退市,纳入
+09,共享经济,DoorDash,DASH,平台中介的外卖上市样本；叙事把外卖放在平台中介，但中国本地生活另册。本条只收美国上市的外卖平台,纳入
+09,共享经济,Meituan,,叙事写中国本地生活，未在美国上市,范围外
+10,金融科技与支付,PayPal,PYPL,叙事与利润报告点名；2015 年分拆上市,纳入
+10,金融科技与支付,Block / Square,XYZ,叙事与利润报告点名；2015 年上市，现用代码 XYZ,纳入
+10,金融科技与支付,Affirm,AFRM,叙事与利润报告点名；2021 年上市,纳入
+10,金融科技与支付,Visa,V,支付网络上市公司；利润报告把卡组织留在传统入口一侧。纳入是因为当时公开支付叙事会同时点名卡组织，利润分母另写,纳入
+10,金融科技与支付,Mastercard,MA,同上,纳入
+10,金融科技与支付,SoFi,SOFI,2021 年前后金融科技上市样本；项目文件未单列利润,纳入
+10,金融科技与支付,Upstart,UPST,2020 年上市的消费信贷样本；项目文件未单列利润,纳入
+10,金融科技与支付,Ant Group,,招股后上市暂停，未成为美国上市公司,范围外
+10,金融科技与支付,Stripe,,利润报告点名，当时未美国上市,范围外
+10,金融科技与支付,Klarna,KLAR,利润报告点名；2025 年才有美国存托股，2021 年高峰时未美国上市，不进入当时价格格,范围外
+11,大数据与移动广告,Meta / Facebook,META,清单与叙事文件点名,纳入
+11,大数据与移动广告,Google / Alphabet,GOOGL,清单与叙事文件点名；含 DoubleClick 收购,纳入
+11,大数据与移动广告,Twitter,TWTR,移动广告窗口内的上市社交广告公司；后来退市,纳入
+11,大数据与移动广告,Snap,SNAP,2017 年上市的移动广告公司，处于叙事窗口内,纳入
+11,大数据与移动广告,Pinterest,PINS,2019 年上市的广告平台，处于叙事窗口内,纳入
+11,大数据与移动广告,The Trade Desk,TTD,2016 年上市的程序化广告公司，处于叙事窗口内,纳入
+11,大数据与移动广告,ByteDance,,清单点名，未美国上市,范围外
+12,流媒体,Netflix,NFLX,清单与叙事文件点名,纳入
+12,流媒体,Disney,DIS,清单与叙事文件点名 Disney+,纳入
+12,流媒体,iQiyi,IQ,叙事文件点名；美国存托股,纳入
+12,流媒体,Comcast,CMCSA,叙事文件点名 NBCUniversal 用片库进入流媒体,纳入
+12,流媒体,Warner / WBD,WBD,叙事文件点名华纳；价格史接到后来的 Warner Bros Discovery。该代码表显示后来退市,纳入
+12,流媒体,Paramount / Skydance,SKYD,叙事文件点名派拉蒙；Sharadar 将 Viacom、CBS、Paramount 历史接到现用代码 SKYD,纳入
+12,流媒体,Roku,ROKU,流媒体设备与频道平台，2017 年上市，处于窗口；代码表显示后来退市,纳入
+13,深度学习,NVIDIA,NVDA,叙事文件点名为公开市场载体,纳入
+13,深度学习,IBM,IBM,叙事文件点名 Watson；商业化失败样本,纳入
+13,深度学习,Google / Alphabet,GOOGL,叙事文件点名 DeepMind 收购与 AI 实验室,纳入
+13,深度学习,Microsoft,MSFT,深度学习窗口内被公开讨论的大型 AI 投入公司；叙事文件主载体仍是 NVIDIA 与平台实验室,纳入
+13,深度学习,AMD,AMD,GPU 供给对照；叙事文件主表写 NVIDIA 数据中心，AMD 作为同期 GPU 上市公司纳入,纳入
+14,自动驾驶,General Motors,GM,叙事文件点名收购 Cruise,纳入
+14,自动驾驶,Ford,F,叙事文件点名投资并后来退出 Argo,纳入
+14,自动驾驶,Tesla,TSLA,叙事文件点名完全自动驾驶承诺,纳入
+14,自动驾驶,Alphabet,GOOGL,叙事文件点名 Waymo；Waymo 本身未独立上市,纳入
+14,自动驾驶,Uber,UBER,叙事文件点名 Uber ATG,纳入
+14,自动驾驶,Aurora,AUR,叙事文件点名；2021 年 SPAC 上市,纳入
+14,自动驾驶,Mobileye,MBLY,叙事文件写 Mobileye 估值未核；2014–2017 年曾有美国存托股 MBBYF，2022 年再次上市。两条价格史分开记,纳入
+14,自动驾驶,Mobileye NV ADR,MBBYF,同上，早期美国存托股，后来退市,纳入
+14,自动驾驶,TuSimple,TSP,叙事文件点名；后来退市,纳入
+14,自动驾驶,Argo AI,,叙事文件点名，未独立上市,范围外
+14,自动驾驶,Cruise,,叙事文件点名，未独立上市,范围外
+14,自动驾驶,Waymo,,叙事文件点名，未独立上市,范围外
+15,加密资产 / Web3,Coinbase,COIN,叙事文件点名；2021 年直接上市,纳入
+15,加密资产 / Web3,Strategy / MicroStrategy,MSTR,2017 年后被公开当作比特币持仓公司交易；叙事文件未单列其财务,纳入
+15,加密资产 / Web3,Marathon / MARA,MARA,公开市场比特币挖矿公司，处于加密窗口；叙事文件未单列,纳入
+15,加密资产 / Web3,Riot Platforms,RIOT,同上,纳入
+15,加密资产 / Web3,Robinhood,HOOD,2021 年上市，交易入口包含加密；叙事文件未单列其利润,纳入
+15,加密资产 / Web3,Binance,,叙事文件点名，未美国上市,范围外
+15,加密资产 / Web3,FTX,,叙事文件点名，未上市,范围外
+16,电动车,Tesla,TSLA,清单与叙事文件点名,纳入
+16,电动车,Rivian,RIVN,清单与叙事文件点名；2021 年上市,纳入
+16,电动车,Lucid,LCID,清单与叙事文件点名,纳入
+16,电动车,Nikola,NKLAQ,叙事文件点名；后来退市,纳入
+16,电动车,Lordstown,RIDEQ,利润报告点名破产；后来退市,纳入
+16,电动车,Fisker,FSRNQ,清单与利润报告点名；后来退市,纳入
+16,电动车,NIO,NIO,清单点名中国新势力；美国存托股,纳入
+16,电动车,Li Auto,LI,清单点名；美国存托股,纳入
+16,电动车,XPeng,XPEV,清单点名；美国存托股,纳入
+16,电动车,General Motors,GM,叙事写传统车企被迫给出电动化时间表,纳入
+16,电动车,Ford,F,同上,纳入
+16,电动车,BYD,,清单点名，本步未在 Sharadar 代码表找到美国上市证券,范围外
+17,元宇宙,Meta,META,清单与叙事文件点名改名,纳入
+17,元宇宙,Roblox,RBLX,清单与叙事文件点名；2021 年上市,纳入
+17,元宇宙,Microsoft,MSFT,清单与叙事文件写动视交易被放进同一叙事,纳入
+17,元宇宙,NVIDIA,NVDA,清单与叙事文件点名 Omniverse,纳入
+17,元宇宙,Apple,AAPL,叙事文件写破裂后的 Vision Pro，不把主流窗口延到 2024；仍作为被公开叫进空间计算的上市公司观察,纳入
+17,元宇宙,Activision Blizzard,ATVI,叙事文件写动视交易被部分舆论接到元宇宙；后来退市,纳入
+18,生成式 AI,Microsoft,MSFT,清单与叙事文件点名,纳入
+18,生成式 AI,Google / Alphabet,GOOGL,清单与叙事文件点名,纳入
+18,生成式 AI,Meta,META,清单与叙事文件点名,纳入
+18,生成式 AI,Amazon,AMZN,模型竞赛的云与投资方；叙事文件点名大型科技公司资本开支,纳入
+18,生成式 AI,NVIDIA,NVDA,模型训练需求的公开市场载体；与第 20 条重叠,纳入
+18,生成式 AI,Anthropic,ANT,叙事文件写 2026 年上市；窗口尚未走完,纳入
+18,生成式 AI,Palantir,PLTR,生成式窗口内被公开按 AI 软件定价的上市公司；叙事文件主载体仍是模型与云,纳入
+18,生成式 AI,OpenAI,,清单与叙事文件点名，未上市,范围外
+19,半导体与供应链,TSMC,TSM,清单与叙事文件点名；美国存托股,纳入
+19,半导体与供应链,NVIDIA,NVDA,清单与叙事文件点名,纳入
+19,半导体与供应链,ASML,ASML,清单与叙事文件点名；美国存托股,纳入
+19,半导体与供应链,Intel,INTC,清单与叙事文件点名,纳入
+19,半导体与供应链,AMD,AMD,清单与叙事文件点名,纳入
+19,半导体与供应链,Micron,MU,叙事文件存储短缺段落点名,纳入
+19,半导体与供应链,Broadcom,AVGO,短缺与供给链窗口内的大型芯片公司；清单代表名单未单列，本条按当时半导体主线的公开载体纳入,纳入
+19,半导体与供应链,Qualcomm,QCOM,同上，手机与通信芯片,纳入
+19,半导体与供应链,Applied Materials,AMAT,设备与供应链主权叙事中的美国设备商,纳入
+19,半导体与供应链,Lam Research,LRCX,同上,纳入
+19,半导体与供应链,KLA,KLAC,同上,纳入
+19,半导体与供应链,Samsung,,清单点名，本步未找到美国上市证券,范围外
+20,算力与电力,NVIDIA,NVDA,清单与叙事文件点名,纳入
+20,算力与电力,TSMC,TSM,清单点名,纳入
+20,算力与电力,Microsoft,MSFT,清单与叙事文件点名资本开支,纳入
+20,算力与电力,Amazon,AMZN,同上,纳入
+20,算力与电力,Alphabet,GOOGL,同上,纳入
+20,算力与电力,Meta,META,同上,纳入
+20,算力与电力,Oracle,ORCL,叙事文件点名算力云与 Stargate 初始出资,纳入
+20,算力与电力,CoreWeave,CRWV,清单与叙事文件点名；2025 年上市,纳入
+20,算力与电力,Nebius,NBIS,叙事文件点名；美国存托股,纳入
+20,算力与电力,IREN,IREN,叙事文件写 2026 年下跌名单含 Iren；美国存托股,纳入
+20,算力与电力,Constellation Energy,CEG,叙事文件点名购电协议,纳入
+20,算力与电力,Talen Energy,TLN,叙事文件点名与 Amazon 的购电安排,纳入
+20,算力与电力,NextEra Energy,NEE,叙事文件把 NextEra 写入电力与工程,纳入
+20,算力与电力,Vistra,VST,电力侧上市公司；叙事文件写核电运营商进入这一故事，利润报告的支线材料也点名,纳入
+20,算力与电力,GE Vernova,GEV,电力设备；叙事写燃气轮机与发电设备进入科技叙事,纳入
+20,算力与电力,Vertiv,VRT,数据中心电力与散热设备，算力窗口内的公开载体,纳入
+20,算力与电力,Super Micro,SMCI,AI 服务器公开载体,纳入
+20,算力与电力,Arista Networks,ANET,数据中心网络设备公开载体,纳入
+20,算力与电力,Equinix,EQIX,数据中心房东,纳入
+20,算力与电力,Digital Realty,DLR,数据中心房东,纳入
+20,算力与电力,Broadcom,AVGO,定制加速芯片与网络芯片，算力窗口公开载体,纳入
+20,算力与电力,OpenAI,,算力需求方，未上市,范围外
+21,人形机器人,Tesla,TSLA,清单与叙事文件点名 Optimus,纳入
+21,人形机器人,NVIDIA,NVDA,叙事文件写机器人模型与投资讨论；上市公司载体弱于 Tesla,纳入
+21,人形机器人,Figure,,清单与叙事文件点名，未上市,范围外
+21,人形机器人,Unitree,,清单点名，科创板上市，不是美国上市公司,范围外
+21,人形机器人,Agility,,叙事文件点名，未上市,范围外
+21,人形机器人,Apptronik,,叙事文件点名，未上市,范围外
+21,人形机器人,Physical Intelligence,,叙事文件点名，未上市,范围外
